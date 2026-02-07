@@ -1,4 +1,4 @@
-import pageload from "./pageload";
+import loadPage from "./loadPage";
 import homeMain from "./images/home-main.jpg";
 
 // create elements
@@ -16,4 +16,8 @@ pageDiv.appendChild(headerElement);
 pageDiv.appendChild(img);
 pageDiv.appendChild(description);
 
-pageload(pageDiv);
+loadPage(pageDiv);
+
+function tabSwitch() {
+
+}

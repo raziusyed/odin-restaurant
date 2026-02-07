@@ -1,6 +1,6 @@
-function pageload(page) {
+function loadPage(page) {
     const contentDiv = document.querySelector("#content");
     contentDiv.appendChild(page);
 }
 
-export default pageload;
+export default loadPage;
