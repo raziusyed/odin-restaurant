@@ -1,5 +1,7 @@
 import loadPage from "./loadPage";
+import clearPage from "./clearPage";
 import homeMain from "./images/home-main.jpg";
+import menu from "./menu";
 
 // create elements
 const pageDiv = document.createElement("div");
@@ -18,6 +20,10 @@ pageDiv.appendChild(description);
 
 loadPage(pageDiv);
 
-function tabSwitch() {
-
+function tabSwitch(page) {
+    clearPage();
+    page();
 }
+
+const menuButton = document.querySelector("#menu");
+menuButton.addEventListener("click", () => tabSwitch(menu));
