@@ -7,12 +7,12 @@ import menu from "./menu";
 const pageDiv = document.createElement("div");
 const headerElement = document.createElement("h1");
 const img = document.createElement("img");
-const description = document.createElement("p");
+const description = document.createElement("i");
 
 // give them content
-headerElement.textContent = "Amazing Restauarant";
+headerElement.textContent = "Roast & Rise";
 img.src = homeMain;
-description.textContent = "This is the best restauarant ever!"
+description.textContent = "We take coffee seriously. Mornings lightly."
 
 pageDiv.appendChild(headerElement);
 pageDiv.appendChild(img);
