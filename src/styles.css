@@ -68,3 +68,52 @@ nav {
 #description {
     margin-bottom: 24px;
 }
+
+#menuContainer {
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    margin: 24px auto;
+    display: grid;
+    grid-template-columns: 50px 150px 100px 100px;
+    grid-template-rows: auto repeat(7, 50px);
+    row-gap: 10px;
+}
+
+#regularHeader {
+    grid-column: 3 / 4;
+}
+
+.item-img-container {
+    align-self: stretch;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+#espresso {
+    transform: translate(-10px, -20px) scale(1.5);
+}
+
+#macchiato {
+    transform: translate(-5px, -20px) scale(1.2);
+}
+
+#flatWhite {
+    transform: translate(-5px, 5px) scale(1.5);
+}
+
+#capaccino {
+    transform: translateY(-15px) scale(1.1);
+}
+
+#latte {
+    transform: translateY(-15px) scale(1.3);
+}
+
+#mocha {
+    transform: translateY(-15px) scale(1.3);
+}
+
+#hotChocolate {
+    transform: translateY(-20px);
+}
