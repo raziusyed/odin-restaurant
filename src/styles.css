@@ -6,6 +6,10 @@
   margin: 0;
 }
 
+input, button, textarea, select {
+  font: inherit;
+}
+
 img {
     display: block;
     max-width: 100%;
@@ -116,4 +120,76 @@ nav {
 
 #hotChocolate {
     transform: translateY(-20px);
+}
+
+#contact-header {
+    text-align: center;
+    margin: 24px 0;
+}
+
+#contact-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+#contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#name-row {
+    display: flex;
+    gap: 12px;
+}
+
+#name-row .form-field {
+    flex: 1;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.form-field input,
+.form-field textarea {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+#contact-submit {
+    padding: 10px;
+    border: none;
+    background-color: #333;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#contact-submit:hover {
+    background-color: #555;
+}
+
+#contact-info-column {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.info-card {
+    padding: 16px;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+}
+
+.info-header {
+    font-weight: bold;
+    margin-bottom: 8px;
 }
