@@ -48,29 +48,34 @@ function contact() {
 
     nameRow.id = "name-row";
 
-    firstNameLabel.textContent = "First Name";
+    firstNameLabel.textContent = "First Name *";
     firstNameLabel.setAttribute("for", "firstName");
     firstNameInput.id = "firstName";
     firstNameInput.type = "text";
     firstNameInput.placeholder = "First Name";
+    firstNameInput.required = true;
+    firstNameInput.minLength = 2;
     firstNameContainer.classList.add("form-field");
     firstNameContainer.append(firstNameLabel, firstNameInput);
 
-    lastNameLabel.textContent = "Last Name";
+    lastNameLabel.textContent = "Last Name *";
     lastNameLabel.setAttribute("for", "lastName");
     lastNameInput.id = "lastName";
     lastNameInput.type = "text";
     lastNameInput.placeholder = "Last Name";
+    lastNameInput.required = true;
+    lastNameInput.minLength = 2;
     lastNameContainer.classList.add("form-field");
     lastNameContainer.append(lastNameLabel, lastNameInput);
 
     nameRow.append(firstNameContainer, lastNameContainer);
 
-    emailLabel.textContent = "Email";
+    emailLabel.textContent = "Email *";
     emailLabel.setAttribute("for", "email");
     emailInput.id = "email";
     emailInput.type = "email";
     emailInput.placeholder = "Email";
+    emailInput.required = true;
     emailContainer.classList.add("form-field");
     emailContainer.append(emailLabel, emailInput);
 
@@ -79,14 +84,18 @@ function contact() {
     phoneInput.id = "phone";
     phoneInput.type = "tel";
     phoneInput.placeholder = "Phone";
+    phoneInput.pattern = "\\d{3}[\\-]?\\d{3}[\\-]?\\d{4}";
+    phoneInput.title = "Format: 123-456-7890 or 1234567890";
     phoneContainer.classList.add("form-field");
     phoneContainer.append(phoneLabel, phoneInput);
 
-    messageLabel.textContent = "Message";
+    messageLabel.textContent = "Message *";
     messageLabel.setAttribute("for", "message");
     messageTextArea.id = "message";
     messageTextArea.placeholder = "Your message...";
     messageTextArea.rows = 5;
+    messageTextArea.required = true;
+    messageTextArea.minLength = 10;
     messageContainer.classList.add("form-field");
     messageContainer.append(messageLabel, messageTextArea);
 
@@ -95,6 +104,16 @@ function contact() {
     submitButton.id = "contact-submit";
 
     contactForm.append(nameRow, emailContainer, phoneContainer, messageContainer, submitButton);
+
+    contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        if (contactForm.checkValidity()) {
+            contactForm.reset();
+            alert("Thank you! Your message has been sent.");
+        } else {
+            contactForm.reportValidity();
+        }
+    });
 
     // right column
     const rightColumn = document.createElement("div");

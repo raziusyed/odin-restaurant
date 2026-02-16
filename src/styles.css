@@ -164,6 +164,11 @@ nav {
     border-radius: 4px;
 }
 
+.form-field input:invalid:not(:placeholder-shown),
+.form-field textarea:invalid:not(:placeholder-shown) {
+    border-color: #e74c3c;
+}
+
 #contact-submit {
     padding: 10px;
     border: none;
