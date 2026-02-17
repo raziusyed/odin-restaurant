@@ -1,5 +1,5 @@
 import homeMain from "./images/home-main.jpg";
-import loadPage from "./loadPage";
+import loadPage from "./loadPage.js";
 
 function home() {
     // create elements

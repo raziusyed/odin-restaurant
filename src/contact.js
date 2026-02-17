@@ -1,4 +1,4 @@
-import loadPage from "./loadPage";
+import loadPage from "./loadPage.js";
 
 function contact() {
 

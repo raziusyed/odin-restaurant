@@ -1,8 +1,8 @@
-import loadPage from "./loadPage";
-import clearPage from "./clearPage";
-import home from "./home";
-import menu from "./menu";
-import contact from "./contact";
+import loadPage from "./loadPage.js";
+import clearPage from "./clearPage.js";
+import home from "./home.js";
+import menu from "./menu.js";
+import contact from "./contact.js";
 
 import "./styles.css";
 

@@ -1,4 +1,4 @@
-import loadPage from "./loadPage";
+import loadPage from "./loadPage.js";
 import espresso from "./images/espresso.jpg";
 import macchiato from "./images/macchiato.jpg";
 import flatWhite from "./images/flat-white.jpg";
